@@ -33,12 +33,14 @@ event.recipes.enderio.soul_binding(
 ```
 
 ## Tank
+```js
 event.recipes.enderio.tank(
 'minecraft:diamond', //result
 'minecraft:stick', //input
 '200x minecraft:lava' //fluid 
 ) 
 .mode("fill") // optional, defaults to fill can be "empty"
+```
 
 ## VAT (Fermenting) (WIP)
 
