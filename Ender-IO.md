@@ -26,20 +26,6 @@ event.recipes.enderio.alloy_smelting(
 
 ## Soul Binding
 ```js
-event.recipes.enderio.alloy_smelting(
-    'minecraft:diamond', //result
-    ["minecraft:stick"]) //inputs
-    .energy(1000) // optional, defaults to 1000
-    .experience(0.3) //optional, defaults to 0.3
-    .isSmelting(false) //optional, default to false
-
-
-event.recipes.enderio.slicing(
-    'minecraft:diamond', //result
-    ["minecraft:stick", "minecraft:oak_planks"]) //inputs
-    .energy(1000) // optional, defaults to 1000
-
-
 event.recipes.enderio.soul_binding(
     'minecraft:diamond', //result
     "minecraft:stick", //input
