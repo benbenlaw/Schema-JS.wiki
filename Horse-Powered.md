@@ -1,8 +1,8 @@
 # [Horse Powered](https://www.curseforge.com/minecraft/mc-mods/horse-powered)
 
 ## Chopping
- (result (ItemStack), ingredient (Ingredient), time (int) )
 ```js
+event.recipes.horsepowered.chopping(ItemStack, Ingredient, int)
 event.recipes.horsepowered.chopping('minecraft:diamond', "minecraft:diamond_block", 1)
 ```
 
