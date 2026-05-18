@@ -1,11 +1,13 @@
 https://www.curseforge.com/minecraft/mc-mods/horse-powered
 
-Chopping (result (ItemStack), ingredient (Ingredient), time (int) )
+# Horse Powered
+
+## Chopping (result (ItemStack), ingredient (Ingredient), time (int) )
 ```js
 event.recipes.horsepowered.chopping('minecraft:diamond', "minecraft:diamond_block", 1)
 ```
 
-Grinding (result (ItemStack), ingredient (Ingredient), time (int) )
+## Grinding (result (ItemStack), ingredient (Ingredient), time (int) )
 ```js
 event.recipes.horsepowered.grinding('minecraft:diamond', "minecraft:diamond_block", 1)
 ```
@@ -14,7 +16,7 @@ Optional secondary output
 event.recipes.horsepowered.grinding('alltheores:iron_dust', "minecraft:iron_ingot", 1).secondary('alltheores:iron_dust').secondaryChance(50)
 ```
 
-Pressing (ingredient (Ingredient), inputCount (int) )
+## Pressing (ingredient (Ingredient), inputCount (int) )
 Fluid Result
 ```js
 event.recipes.horsepowered.pressing('minecraft:dirt', 1).fluidResult('minecraft:water')
