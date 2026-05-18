@@ -2,29 +2,46 @@
 
 ## Chopping
 ```js
-event.recipes.horsepowered.chopping(ItemStack, Ingredient, int)
-event.recipes.horsepowered.chopping('minecraft:diamond', "minecraft:diamond_block", 1)
+event.recipes.horsepowered.chopping(
+'minecraft:diamond', //result
+"minecraft:diamond_block", //input
+1 //time
+)
 ```
 
 ## Grinding
 ```js
-event.recipes.horsepowered.grinding(ItemStack, Ingredient, int) 
-event.recipes.horsepowered.grinding('minecraft:diamond', "minecraft:diamond_block", 1)
+event.recipes.horsepowered.grinding(
+'minecraft:diamond', //result
+"minecraft:diamond_block", //input
+1 //time
+)
 ```
 Optional secondary output
 ```js
-event.recipes.horsepowered.grinding(ItemStack, Ingredient, int).secondary(ItemStack).secondaryChance(int)
-event.recipes.horsepowered.grinding('alltheores:iron_dust', "minecraft:iron_ingot", 1).secondary('alltheores:iron_dust').secondaryChance(50)
+event.recipes.horsepowered.grinding(
+'alltheores:iron_dust', //result
+"minecraft:iron_ingot", //input
+1 //time
+)
+.secondary('alltheores:iron_dust') //secondary output
+.secondaryChance(50) //secondary output chance eg 50 is 50%
 ```
 
 ## Pressing
 Fluid Result
 ```js
-event.recipes.horsepowered.pressing(ItemStack, int).fluidResult(FluidStack)
-event.recipes.horsepowered.pressing('minecraft:dirt', 1).fluidResult('100x minecraft:water')
+event.recipes.horsepowered.pressing(
+'minecraft:dirt', //input
+1 //input count
+)
+.fluidResult('100x minecraft:water') //fluid result
 ```
 Item Result
 ```js
-event.recipes.horsepowered.pressing(ItemStack, int).itemResult(ItemStack)
-event.recipes.horsepowered.pressing('minecraft:sand', 2).itemResult('minecraft:diamond')
+event.recipes.horsepowered.pressing(
+'minecraft:sand', //input
+2 // inputcount
+)
+.itemResult('minecraft:diamond') //item result
 ```
