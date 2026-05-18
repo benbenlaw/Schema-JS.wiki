@@ -1,4 +1,4 @@
-# [Horse Powered](https:  www.curseforge.com minecraft mc‐mods horse‐powered)
+# [Horse Powered](https://www.curseforge.com/minecraft/mc-mods/horse-powered)
 
 ## Chopping (result (ItemStack), ingredient (Ingredient), time (int) )
 ```js
