@@ -17,12 +17,15 @@ Optional secondary output
 event.recipes.horsepowered.grinding('alltheores:iron_dust', "minecraft:iron_ingot", 1).secondary('alltheores:iron_dust').secondaryChance(50)
 ```
 
-## Pressing (ingredient (Ingredient), inputCount (int) )
+## Pressing
+(ingredient (Ingredient), inputCount (int) )
 Fluid Result
+.fluidResult(FluidStack)
 ```js
-event.recipes.horsepowered.pressing('minecraft:dirt', 1).fluidResult('minecraft:water')
+event.recipes.horsepowered.pressing('minecraft:dirt', 1).fluidResult('100x minecraft:water')
 ```
 Item Result
+.itemResult(ItemResult)
 ```js
 event.recipes.horsepowered.pressing('minecraft:sand', 2).itemResult('minecraft:diamond')
 ```
