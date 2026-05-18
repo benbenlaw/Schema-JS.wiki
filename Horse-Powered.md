@@ -14,7 +14,7 @@ event.recipes.horsepowered.chopping(
 event.recipes.horsepowered.grinding(
 'minecraft:diamond', //result
 "minecraft:diamond_block", //input
-   1 //time
+1 //time
 )
 ```
 Optional secondary output
