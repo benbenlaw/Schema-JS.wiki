@@ -18,7 +18,7 @@ event.recipes.horsepowered.grinding('alltheores:iron_dust', "minecraft:iron_ingo
 ```
 
 ## Pressing
-(ingredient (Ingredient), inputCount (int) )
+(ingredient (Ingredient), inputCount (int))
 Fluid Result
 .fluidResult(FluidStack)
 ```js
