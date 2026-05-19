@@ -45,3 +45,22 @@ event.recipes.horsepowered.pressing(
 )
 .itemResult('minecraft:diamond') //item result
 ```
+
+# Crushing
+```js
+event.recipes.horsepowered.crushing(
+'minecraft:diamond', //result
+"minecraft:diamond_block", //input
+1 //time
+)
+.priority('0') // Set the priority to high to ensure it runs before other recipes that may conflict with it
+.hungerCost(0.0) // set hunger cost for the recipe 
+```
+
+# Drying
+event.recipes.horsepowered.drying(
+'minecraft:diamond', //result
+"minecraft:diamond_block", //input
+1 //time
+)
+
