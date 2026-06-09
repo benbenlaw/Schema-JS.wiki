@@ -41,8 +41,8 @@ event.recipes.casting.solidifier(
 
 
 
-# [Strainers](https://www.curseforge.com/minecraft/mc-mods/bbl-strainers)
-## Solidifier
+# [Strainers](https://www.curseforge.com/minecraft/mc-mods/opolis-strainers)
+## Strainer
 ```js
     event.recipes.strainers.strainer(
         "minecraft:diamond", //result, chance result
