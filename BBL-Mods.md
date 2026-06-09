@@ -57,3 +57,77 @@
         0.3) //additional chance per tier above min mesh tier level
    .fluid("minecraft:water") //optional fluid, not having this means the strainer will run without a fluid
 ```
+
+
+
+
+# [Utility](https://www.curseforge.com/minecraft/mc-mods/bbl-utility)
+## Drying Table
+```js
+    event.recipes.utility.drying_table(
+        "minecraft:emerald", //result
+        "minecraft:diamond" //input
+    )
+```
+```js
+    event.recipes.utility.drying_table(
+        "minecraft:dirt", //result
+        "minecraft:gravel" //input
+    ).fluid("340x minecraft:water") //if the recipe requires a certain amount of fluid
+```
+```js
+    event.recipes.utility.drying_table(
+        "minecraft:obsidian", //result
+        "minecraft:cobblestone" //input
+    ).fluid("500x minecraft:lava") //if the recipe requires a certain amount of fluid
+        .consumeAmount(200)//if the recipe consumes a certain amount of fluid per craft
+```
+
+## Fluid Generator
+```js
+    event.recipes.utility.fluid_generator(
+        "20x minecraft:water", //amount of fluid produced per recipe
+        "water" // the fluid that is needed inside an item for the recipe to work eg bucket of water or tanks of water
+    )
+```
+
+## Resource Generator
+```js
+    event.recipes.utility.resource_generator(
+        "minecraft:gravel", //result
+        "minecraft:gravel", //input
+        "150x minecraft:water", //left tank fluid
+        "230x minecraft:lava", //right tank fluid
+        true, //consume left fluid
+        false //consume right fluid
+    )
+```
+
+## Summoning
+```js
+    event.recipes.utility.summoning(
+        "minecraft:zombie", //entity summoned
+        "minecraft:diamond", //input ingredient
+        "minecraft:stone" //block below summoner
+    )
+```
+```js
+    event.recipes.utility.summoning(
+        "minecraft:skeleton", //entity summoned
+        "minecraft:emerald", //input ingredient
+        "#minecraft:logs" //block below summoner this supports tags
+    ).entityData({
+        CustomName: "Bob",
+        PersistenceRequired: true
+    }) //custom entity data, to spawn mobs with items ect
+```
+```js
+    event.recipes.utility.summoning(
+        "minecraft:cow", //entity summoned
+        "minecraft:obsidian", //input ingredient
+        "#minecraft:planks" //block below summoner this supports tags
+    ).entityData({
+        CustomName: "Hot Cow",
+        variant: "minecraft:warm"
+    }) //custom entity data, to spawn mobs with items ect
+        .temperatureVariant("warm") //this is the blocks that can be around the summoning block "warm" is lava like, "cold" is ice like, "temperate" is neither of those. "utility:hot_blocks" and "utility:cold_blocks" are the tags used to define hot and cold blocks 
