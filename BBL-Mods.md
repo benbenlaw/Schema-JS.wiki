@@ -47,7 +47,6 @@
         "minecraft:dirt", //input
         3, //min mesh tier
         0.3) //additional chance per tier above min mesh tier level
-   .fluid("minecraft:water") //optional fluid, not having this means the strainer will run without a fluid
 ```
 ```js
     event.recipes.strainers.strainer(
