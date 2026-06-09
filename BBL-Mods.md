@@ -6,7 +6,6 @@
         '100x casting:molten_iron', //fluidstack, amount in the stack is the amount used per recipe
         1000 //temp
     )
-)
 ```
 
 ## Melting
