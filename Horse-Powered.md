@@ -58,9 +58,11 @@ event.recipes.horsepowered.crushing(
 ```
 
 # Drying
+```js
 event.recipes.horsepowered.drying(
 'minecraft:diamond', //result
 "minecraft:diamond_block", //input
 1 //time
 )
+```
 
