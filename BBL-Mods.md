@@ -36,3 +36,26 @@ event.recipes.casting.solidifier(
 ) 
 .durationModifier(2.0) //optional, base duration (200) * this amount for new duration time
 ```
+
+
+
+
+
+# [Strainers](https://www.curseforge.com/minecraft/mc-mods/bbl-strainers)
+## Solidifier
+```js
+    event.recipes.strainers.strainer(
+        "minecraft:diamond", //result, chance result
+        "minecraft:dirt", //input
+        3, //min mesh tier
+        0.3) //additional chance per tier above min mesh tier level
+        .fluid("minecraft:water") //optional fluid, not having this means the strainer will run without a fluid
+```
+```js
+    event.recipes.strainers.strainer(
+        ["minecraft:obsidian", 0.12], //result, chance result, 0.12 is the chance eg 12%
+        "minecraft:dirt", //input
+        3, //min mesh tier
+        0.3) //additional chance per tier above min mesh tier level
+        .fluid("minecraft:water") //optional fluid, not having this means the strainer will run without a fluid
+```
