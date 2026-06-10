@@ -66,3 +66,21 @@ event.recipes.horsepowered.drying(
 )
 ```
 
+# Trapping
+```js
+    event.recipes.horsepowered.trapping(
+        "minecraft:diamond", //input
+        "minecraft:cow" //entity
+    )
+
+    event.recipes.horsepowered.trapping(
+        "minecraft:emerald", //input
+        "minecraft:bat" //entity
+    ).biome("minecraft:plains") // can be biome tag as well like "#minecraft:is_nether"
+        .waterlogged(true) // makes the recipe require waterlogged trap
+        .baitConsumed(true) // if the bait item is consumed
+        .baitConsumeChance(56.0) // if bait consumed is true a chance value can be set
+        .priority(100) //priority of the recipe
+        .time(500) //time in tick for the recipe
+        .id("horsepowered:test")
+```
