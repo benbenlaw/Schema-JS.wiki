@@ -1,13 +1,13 @@
-[Applied Energistics 2](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2)
+# [Applied Energistics 2](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2)
 
-    //Charger
+    ## Charger
 ```js
     event.recipes.ae2.charger(
         "minecraft:diamond", //output
         "minecraft:emerald" //input
     ).id('schemajs:ae2/charger')
 ```
-    //Entropy
+    ## Entropy
 ```js
     event.recipes.ae2.entropy(
         "minecraft:sand", //result can be fluid, block or item. will check in that order as well
@@ -23,7 +23,7 @@
     ).id('schemajs:ae2/entropy2')
 ```
 
-    //Matter Cannon
+    ## Matter Cannon
 ```js
     event.recipes.ae2.matter_cannon(
         "minecraft:iron_ingot", //input
@@ -31,7 +31,7 @@
     ).id('schemajs:ae2/matter_cannon')
 ```
 
-    //Inscriber
+    ## Inscriber
 ```js
     event.recipes.ae2.inscriber(
         "minecraft:diamond", //result
@@ -48,7 +48,7 @@
     ).id('schemajs:ae2/inscriber2')
 ```
 
-    //Transform
+    ## Transform
 ```js
     event.recipes.ae2.transform(
         "minecraft:diamond", //result
