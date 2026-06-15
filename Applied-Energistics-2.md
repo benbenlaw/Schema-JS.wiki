@@ -1,6 +1,6 @@
 # [Applied Energistics 2](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2)
 
-    ## Charger
+## Charger
 ```js
     event.recipes.ae2.charger(
         "minecraft:diamond", //output
