@@ -56,6 +56,11 @@
         0.3) //additional chance per tier above min mesh tier level
    .fluid("minecraft:water") //optional fluid, not having this means the strainer will run without a fluid
 ```
+## Custom Fluid Drops
+Must be in start-up scripts
+```js
+    event.create('schemajs:water_drop', 'strainers:strainers_drop').fluid("minecraft:water")
+```
 
 
 
