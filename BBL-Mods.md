@@ -6,8 +6,8 @@
         "minecraft:gravel", //input soil
         100 //duration
     )
-.catalyst("minecraft:dirt") // catalyst slot
-.shearsResult("minecraft:emerald") //additional result with shears upgrade
+    .catalyst("minecraft:dirt") // catalyst slot
+    .shearsResult("minecraft:emerald") //additional result with shears upgrade
 ```
 # [Casting](https://www.curseforge.com/minecraft/mc-mods/bbl-casting)
 
