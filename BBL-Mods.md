@@ -134,9 +134,8 @@ Must be in start-up scripts
         CustomName: "Hot Cow",
         variant: "minecraft:warm"
     }) //custom entity data, to spawn mobs with items ect
-        .temperatureVariant("warm") 
+        .temperatureVariant("warm") //this is the blocks that can be around the summoning block "warm" is lava like, "cold" is ice like, "temperate" is neither of those. "utility:hot_blocks" and "utility:cold_blocks" are the tags used to define hot and cold blocks 
 ```
-//this is the blocks that can be around the summoning block "warm" is lava like, "cold" is ice like, "temperate" is neither of those. "utility:hot_blocks" and "utility:cold_blocks" are the tags used to define hot and cold blocks 
 
 
 
