@@ -135,3 +135,14 @@ Must be in start-up scripts
         variant: "minecraft:warm"
     }) //custom entity data, to spawn mobs with items ect
         .temperatureVariant("warm") //this is the blocks that can be around the summoning block "warm" is lava like, "cold" is ice like, "temperate" is neither of those. "utility:hot_blocks" and "utility:cold_blocks" are the tags used to define hot and cold blocks 
+
+
+
+
+# [Infinity Storage](https://www.curseforge.com/minecraft/mc-mods/infinity-drives)
+## Custom Infinity Drives
+Must be in start-up scripts
+```js
+    event.create('schemajs:test_item', 'infinitystorage:infinity_drive').tag("infinitystorage:drives").itemContent("minecraft:diamond")
+    event.create('schemajs:test_fluid', 'infinitystorage:infinity_drive').tag("infinitystorage:drives").fluidContent("minecraft:water")
+```
