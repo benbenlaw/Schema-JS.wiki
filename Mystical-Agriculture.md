@@ -96,3 +96,18 @@
         "minecraft:diamond" //input
     )
 ```
+
+## Seed recipe edits
+Since 26.1.2 Mystical Argiculture doesn't have recipe jsons for its built in seed recipes, so SchemaJS adds a way to change built in default recipe. This goes into server_scripts, to see results in game rejoin the world as JEI will not update its cache with the changes 
+
+```js
+SchemaJSCompatEvents.mysticalAgricultureSeeds(event => {
+
+    event.seedCrafting('mysticalagriculture:diamond_seeds') //the seed item 
+        .seed('minecraft:wheat_seeds') //optional, the seed item that goes in the middle of the infusion recipe
+        .essence('mysticalagriculture:diamond_essence') //optional, the essence that goes in the essence position
+        .ingredient('minecraft:diamond') //optional, the item required for the recipe 
+})
+```
+
+
