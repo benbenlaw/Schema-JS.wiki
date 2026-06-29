@@ -1,4 +1,6 @@
-#Energizing
+# [ Powah!](https:  www.curseforge.com minecraft mc‐mods powah‐rearchitected)
+
+## Energizing
 
 ```j
 event.recipes.powah.energizing(
