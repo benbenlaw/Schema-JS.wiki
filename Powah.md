@@ -1,4 +1,4 @@
-# [ Powah!](https:  www.curseforge.com minecraft mc‐mods powah‐rearchitected)
+# [ Powah](https:  www.curseforge.com minecraft mc‐mods powah‐rearchitected)
 
 ## Energizing
 
