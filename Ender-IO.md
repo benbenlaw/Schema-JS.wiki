@@ -1,5 +1,5 @@
 # [Ender IO](https://www.curseforge.com/minecraft/mc-mods/ender-io)
-
+```js
 ServerEvents.recipes(event => {
 
     //Alloy Smelting
@@ -104,3 +104,4 @@ ServerEvents.recipes(event => {
         .baseTags('minecraft:logs') //optional tag used to set on fire to produce output
         .blockAfterBurning('minecraft:stone') //optional the block that the base block will turn into after crafting the item
 })
+```
