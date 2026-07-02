@@ -20,7 +20,6 @@
 
 ```
 
-
 # [Casting](https://www.curseforge.com/minecraft/mc-mods/bbl-casting)
 
 ## Fuel
