@@ -9,6 +9,18 @@
     .catalyst("minecraft:dirt") // catalyst slot
     .shearsResult("minecraft:emerald") //additional result with shears upgrade
 ```
+
+# [BBL Shops](https://www.curseforge.com/minecraft/mc-mods/bbl-shops)
+```js
+    event.recipes.shops.shop(
+        'minecraft:diamond', //output
+        12, //buy price (can be 0 so not purchasable)
+        1 //sell price (can be 0 so not sellable)
+    ).tier("test"); // optional tier that the player must be granted via command 
+
+```
+
+
 # [Casting](https://www.curseforge.com/minecraft/mc-mods/bbl-casting)
 
 ## Fuel
