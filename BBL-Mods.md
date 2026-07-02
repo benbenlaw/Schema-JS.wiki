@@ -10,7 +10,7 @@
     .shearsResult("minecraft:emerald") //additional result with shears upgrade
 ```
 
-# [BBL Shops](https://www.curseforge.com/minecraft/mc-mods/bbl-shops)
+# [Shops](https://www.curseforge.com/minecraft/mc-mods/bbl-shops)
 ```js
     event.recipes.shops.shop(
         'minecraft:diamond', //output
