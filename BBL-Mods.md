@@ -19,7 +19,7 @@
     ).tier("test"); // optional tier that the player must be granted via command 
 ```
 
-##Custom Coins
+## Custom Coins
 ```js
 StartupEvents.registry('item', event => {
     event.create('schemajs:test_coin', 'shops:coin')
