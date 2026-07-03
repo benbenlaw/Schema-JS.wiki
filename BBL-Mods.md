@@ -17,7 +17,14 @@
         12, //buy price (can be 0 so not purchasable)
         1 //sell price (can be 0 so not sellable)
     ).tier("test"); // optional tier that the player must be granted via command 
+```
 
+##Custom Coins
+```js
+StartupEvents.registry('item', event => {
+    event.create('schemajs:test_coin', 'shops:coin')
+       .value(12) //the value of the coin
+})
 ```
 
 # [Casting](https://www.curseforge.com/minecraft/mc-mods/bbl-casting)
