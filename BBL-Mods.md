@@ -11,6 +11,7 @@
 ```
 
 # [Shops](https://www.curseforge.com/minecraft/mc-mods/bbl-shops)
+## Shop
 ```js
     event.recipes.shops.shop(
         'minecraft:diamond', //output
