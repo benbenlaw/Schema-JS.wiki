@@ -18,6 +18,8 @@
         12, //buy price (can be 0 so not purchasable)
         1 //sell price (can be 0 so not sellable)
     ).tier("test"); // optional tier that the player must be granted via command 
+.trader("minecraft:crafting_table") //makes the shop recipe locked to a trader that requires that block to function
+.order(1) //the order the recipes are shown in the shop screen
 ```
 
 ## Custom Coins
