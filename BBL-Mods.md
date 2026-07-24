@@ -1,3 +1,14 @@
+# [BBL Structure Loot](https://www.curseforge.com/minecraft/mc-mods/bbl-structure-loot-generator)
+```js
+    event.recipes.structureloot.structure_loot(
+        'minecraft:mineshaft', //structure
+        ['minecraft:chests/abandoned_mineshaft'], //list of loot table to roll, must be a chest loot table
+        1, //if you have 5 loot table you can change this value to be 5 to roll every table. if lower eg 3, 3 loot tables will run from the list per recipe
+        1000, //duration
+        200 //rf per tick
+    )
+```
+
 # [BBL Core](https://www.curseforge.com/minecraft/mc-mods/bbl-core)
 ```js
     event.recipes.bblcore.shaped_component_copy('minecraft:diamond_pickaxe', ['AAA', 'ABA', 'CCC'], {
