@@ -1,3 +1,15 @@
+# [BBL Core](https://www.curseforge.com/minecraft/mc-mods/bbl-core)
+```js
+    event.recipes.bblcore.shaped_component_copy('minecraft:diamond_pickaxe', ['AAA', 'ABA', 'CCC'], {
+        A: 'minecraft:obsidian',
+        B: 'minecraft:iron_pickaxe',
+        C: 'minecraft:emerald'
+    },
+        "minecraft:iron_pickaxe", //item to copy component to result item
+        ["minecraft:damage"] //list of the components to copy to the result item from the item above
+    )
+```
+
 # [Cloche](https://www.curseforge.com/minecraft/mc-mods/bbl-cloche)
 ```js
     event.recipes.cloche.cloche(
