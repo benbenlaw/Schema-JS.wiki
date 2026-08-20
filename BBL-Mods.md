@@ -1,14 +1,40 @@
-# [BBL Structure Loot](https://www.curseforge.com/minecraft/mc-mods/bbl-structure-loot-generator)
+# [BBL Loot Generators](https://www.curseforge.com/minecraft/mc-mods/bbl-loot-generator)
 ```js
     event.recipes.structureloot.structure_loot(
-        'minecraft:mineshaft', //structure
-        ['minecraft:chests/abandoned_mineshaft'], //list of loot table to roll, must be a chest loot table
-        1, //if you have 5 loot table you can change this value to be 5 to roll every table. if lower eg 3, 3 loot tables will run from the list per recipe
+        'minecraft:mineshaft', //loot_id
+        ['minecraft:chests/abandoned_mineshaft'], //list of loot table ids (only chests)
+        1, //rolls - if you have 5 entries you can set this to 5 to roll every one. lower, e.g. 3, rolls 3 random entries from the list
         1000, //duration
         200 //rf per tick
+    ).maxDurability(12) //durability of the token
+        .canBeObtained(false) //if the token is inside strucutre loot chests
+        .id('schemajs:structure_loot/loot_structure_1')
     )
 ```
 
+```js
+    event.recipes.structureloot.structure_loot(
+        'minecraft:zombie', //loot_id
+        [["entity", "minecraft:zombie", "minecraft:entities/zombie"]], //list of loot rolls, entity means entity table type, then entity name, then the loot table. Can be mixed
+        1, //rolls - if you have 5 entries you can set this to 5 to roll every one. lower, e.g. 3, rolls 3 random entries from the list
+        23, //duration
+        123 //rf per tick
+    ).maxDurability(1122) //durability of the token
+        .canBeObtained(true) //if the token drops from the entity
+        .id('schemajs:structure_loot/loot_structure_2')
+```
+
+```js
+    event.recipes.structureloot.structure_loot(
+        'minecraft:diamond_ore', //loot_id
+        [["block", "minecraft:diamond_ore", "minecraft:blocks/diamond_ore"]], //list of loot rolls, block means block table type, then block name, then the loot table. Can be mixed
+        1, //rolls - if you have 5 entries you can set this to 5 to roll every one. lower, e.g. 3, rolls 3 random entries from the list
+        23, //duration
+        123 //rf per tick
+    ).maxDurability(1122) //durability of the token
+        .canBeObtained(true) //if the token drops from the block
+        .id('schemajs:structure_loot/loot_structure_3')
+```
 # [BBL Core](https://www.curseforge.com/minecraft/mc-mods/bbl-core)
 ```js
     event.recipes.bblcore.shaped_component_copy('minecraft:diamond_pickaxe', ['AAA', 'ABA', 'CCC'], {
