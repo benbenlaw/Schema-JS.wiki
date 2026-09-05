@@ -7,6 +7,13 @@ event.recipes.horsepowered.chopping(
 "minecraft:diamond_block", //input
 1 //time
 )
+.priority('0') // Set the priority to high to ensure it runs before other recipes that may conflict with it optional
+.hungerCost(0.0) // set hunger cost for the recipe optional
+```
+
+Can have optional
+```js
+.mode("horse_only") //can be any, hand_only or horse_only
 ```
 
 ## Grinding
@@ -16,6 +23,8 @@ event.recipes.horsepowered.grinding(
 "minecraft:diamond_block", //input
 1 //time
 )
+.priority('0') // Set the priority to high to ensure it runs before other recipes that may conflict with it
+.hungerCost(0.0) // set hunger cost for the recipe 
 ```
 Optional secondary output
 ```js
@@ -26,6 +35,11 @@ event.recipes.horsepowered.grinding(
 )
 .secondary('alltheores:iron_dust') //secondary output
 .secondaryChance(50) //secondary output chance eg 50 is 50%
+```
+
+Can have optional
+```js
+.mode("horse_only") //can be any, hand_only or horse_only
 ```
 
 ## Pressing
@@ -82,5 +96,17 @@ event.recipes.horsepowered.drying(
         .baitConsumeChance(56.0) // if bait consumed is true a chance value can be set
         .priority(100) //priority of the recipe
         .time(500) //time in tick for the recipe
+        .title("GOOD") //title for recipe
+        .icon("minecraft:iron_ingot") //icon
         .id("horsepowered:test")
+```
+
+# Bottling (press)
+
+```js
+    event.recipes.horsepowered.bottling(
+        "minecraft:glass_bottle", //container (empty item to be filled)
+        { id: "minecraft:water", amount: 1000 }, //fluid { id, amount }
+        "minecraft:potion" //result
+    ).priority(10) //optional, defaults to 0
 ```
