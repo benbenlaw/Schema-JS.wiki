@@ -1,6 +1,6 @@
 # [Horse Powered](https://www.curseforge.com/minecraft/mc-mods/horse-powered)
 
-## Chopping
+# Chopping
 ```js
 event.recipes.horsepowered.chopping(
 'minecraft:diamond', //result
@@ -16,7 +16,7 @@ Can have optional
 .mode("horse_only") //can be any, hand_only or horse_only
 ```
 
-## Grinding
+# Grinding
 ```js
 event.recipes.horsepowered.grinding(
 'minecraft:diamond', //result
@@ -42,7 +42,7 @@ Can have optional
 .mode("horse_only") //can be any, hand_only or horse_only
 ```
 
-## Pressing
+# Pressing
 Fluid Result
 ```js
 event.recipes.horsepowered.pressing(
