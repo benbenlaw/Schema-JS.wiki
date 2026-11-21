@@ -1,5 +1,6 @@
 # [LTX Industries](https://www.curseforge.com/minecraft/mc-mods/ltx-industries)
 
+```js
 ServerEvents.recipes(event => {
 
     event.recipes.ltxi.pressing(
@@ -34,3 +35,4 @@ ServerEvents.recipes(event => {
         2500000 //energy
     ).group("0/turret").id("techopolis:ltxi/test_fabricating")
 })
+```
