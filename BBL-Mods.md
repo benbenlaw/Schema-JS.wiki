@@ -228,3 +228,43 @@ Must be in start-up scripts
     event.create('schemajs:test_item', 'infinitystorage:infinity_drive').tag("infinitystorage:drives").itemContent("minecraft:diamond")
     event.create('schemajs:test_fluid', 'infinitystorage:infinity_drive').tag("infinitystorage:drives").fluidContent("minecraft:water")
 ```
+
+# [BBL Rifts](https://www.curseforge.com/minecraft/mc-mods/bbl-rifts)
+    event.recipes.rifts.crusher(
+        "2x #c:dusts/iron", //output (items or tags)
+        "#c:ores/iron", //ingredient
+        100, //processing time
+        80 //rift energy per tick
+    ).bonus(["#c:dusts/iron", 0.5]) //optional: 50% chance of a bonus item
+        .id("techopolis:rifts/test_crusher")
+
+    //Infuser: output, ingredients, rift energy per tick
+    event.recipes.rifts.infuser(
+        "rifts:rift_pearl", //output
+        ["minecraft:ender_pearl"], //ingredients
+        1000 //rift energy per tick
+    ).id("techopolis:rifts/test_infuser")
+
+    //Quarry: focus, results as [item, weight] pairs, processing time, rift energy per tick
+    //Weights are relative to each other (they are not limited to 0 - 1)
+    event.recipes.rifts.quarry(
+        "rifts:advanced_rift_focus", //focus
+        [
+            ["2x minecraft:raw_iron", 30],
+            ["3x minecraft:raw_copper", 25],
+            ["minecraft:raw_gold", 5]
+        ],
+        160, //processing time
+        200 //rift energy per tick
+    ).id("techopolis:rifts/test_quarry")
+
+    //Converter: input block (state or #tag), output block state, processing time, rift energy per tick
+    event.recipes.rifts.converter(
+        "minecraft:water[level=0]", //input
+        "minecraft:blue_ice", //output
+        200, //processing time
+        200 //rift energy per tick
+    ).fromDimension("minecraft:overworld") //optional
+        .toDimension("rifts:rift") //optional
+        .ignoreBlockState(false) //optional
+        .id("techopolis:rifts/test_converter")
