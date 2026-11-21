@@ -1,3 +1,5 @@
+# [LTX Industries](https://www.curseforge.com/minecraft/mc-mods/ltx-industries)
+
 ServerEvents.recipes(event => {
 
     event.recipes.ltxi.pressing(
